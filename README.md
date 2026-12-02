@@ -4,7 +4,7 @@ Este projeto consiste no desenvolvimento de um portal com dashboards interativos
 
 <b>Teve seu desenvolvimento durante o 1°Semestre do ano de 2026.</b>
 
-## Índice 
+## Sumário 
 ♦ [Visualizar Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzVmOTdmOWMtOGE5Ny00ZmFiLWJhYzUtZGNiZjA4ZDEwOTNjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=af661d0682da87ab750f)
 
 
