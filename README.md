@@ -3,7 +3,9 @@ Este projeto tem como objetivo tratar dados e desenvolver um dashboard, visando 
 <b>Teve seu desenvolvimento durante o 1°Semestre do ano de 2026.</b>
 
 ♦ [Visualizar Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzVmOTdmOWMtOGE5Ny00ZmFiLWJhYzUtZGNiZjA4ZDEwOTNjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=af661d0682da87ab750f)
-♦ [Historia de desenvolvimento](Demonstração Dashboard.md)
+
+
+♦ [Historia de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Demonstra%C3%A7%C3%A3o%20Dashboard.md)
 
 ## Requisitos
 
