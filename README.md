@@ -1,5 +1,7 @@
 # Mapeamento-Regional-do-Ecossistema
 Este projeto consiste no desenvolvimento de um portal com dashboards interativos para analisar e visualizar dados industriais e de serviços de São José dos Campos e região. A solução busca mapear o perfil produtivo local, destacar os principais setores econômicos e apoiar a tomada de decisões, com foco especial na indústria aeronáutica, usinagem e materiais compósitos.
+
+
 <b>Teve seu desenvolvimento durante o 1°Semestre do ano de 2026.</b>
 
 ## Índice 
