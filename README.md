@@ -14,7 +14,7 @@ Este projeto consiste no desenvolvimento de um portal com dashboards interativos
 ♦ [Resumo de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Demonstra%C3%A7%C3%A3o%20Dashboard.md)
 
 
-♦ [Informações da organização do projeto](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Organiza%C3%A7%C3%A3o.md)
+♦ [Informações da organização Scrum do projeto](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Organiza%C3%A7%C3%A3o.md)
 
 ## Tecnologias Utilizadas
 <p>
