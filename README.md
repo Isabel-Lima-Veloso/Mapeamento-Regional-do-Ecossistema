@@ -3,17 +3,16 @@ Este projeto tem como objetivo tratar dados e desenvolver um dashboard, visando 
 
 ## Requisitos
 
-| Requisito Funcionais do Projeto | Requisito Não Funcionais do Parceiro |
+| Requisito Funcionais do Projeto | Requisito Não Funcionais do Projeto |
 |-----------------------|-----------------------|
 | O dashboard deve apresentar uma visão geral dos setores econômicos de São José dos Campos e Região com base na RAIS | O dashboard deve apresentar boa performance na exibição dos dados |
-| O dashboard deve permitir a comparação entre setores econômicos | O dashboard deve ser intuitivo e de fácil utilização |
+| O dashboard deve permitir a comparação entre setores econômicos | O dashboard deve ser intuitivo e de fácil utilização, deve permitir navegação entre diferentes telas |
 | O dashboard deve apresentar indicadores de emprego por setor | Os dados apresentados devem ser confiáveis e consistentes |
 | O dashboard deve permitir a filtragem dos dados por ano | O dashboard deve suportar grande volume de dados da RAIS |
 | O dashboard deve apresentar uma análise específica do setor aeronáutico | O dashboard deve permitir atualização dos dados |
 | O dashboard deve permitir a comparação do setor aeronáutico com outros setores | O dashboard deve possuir visualização clara e organizada |
-| O dashboard deve apresentar a distribuição geográfica dos dados (UF ou município) |
+| O dashboard deve apresentar a distribuição geográfica dos dados (UF ou município) | O dashboard deve apresentar tempo de resposta adequado |
 | O dashboard deve apresentar gráficos interativos | O dashboard deve ser compatível com diferentes dispositivos |
-| O dashboard deve permitir navegação entre diferentes telas | O dashboard deve apresentar tempo de resposta adequado |
 
 ## Equipe
 
