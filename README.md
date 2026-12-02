@@ -35,7 +35,7 @@ Este projeto consiste no desenvolvimento de um portal com dashboards interativos
 | <a href="https://github.com/DanteCry0" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | Dante Gabriel |Scrum Master|
 | <a href="https://github.com/IsaacGpi6" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | Isaac Oliveira | Product Owner|
 | <a href="https://github.com/Isabel-Lima-Veloso" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | Isabel Veloso | Dev Team |
-| <a href="" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | Gabriel Vanil | Dev Team 
+| <a href="" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | Gabriel Vanil | Dev Team |
 | <a href="https://github.com/Joao-Sepulveda04" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | João Paulo | Dev Team |
 | <a href="" target="_blank"><img src="https://img.shields.io/badge/GitHub-111217?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>   | Rian Vinícius | Dev Team |
 </div>
