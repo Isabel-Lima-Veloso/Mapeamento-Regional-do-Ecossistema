@@ -1,4 +1,5 @@
 
+
 # Resumo das Sprints
 Frisa-se que o projeto foi fragmentado em sprints, assegurando alinhamento entre desenvolvimento e expectativas. Cada Sprint seguiu etapas estruturadas; então, nesta página, apresenta-se a descrição do desenvolvimento de todas as sprints entregues para finalização do projeto. 
 
