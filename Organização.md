@@ -1,0 +1,43 @@
+## Requisitos
+
+### Requisitos Funcionais:
+
+| Número do Requisito | Requisito do Parceiro |
+|---------------------|-----------------------|
+| RF1 | O dashboard deve apresentar uma visão geral dos setores econômicos de São José dos Campos e Região com base na RAIS |
+| RF2 | O dashboard deve permitir a comparação entre setores econômicos |
+| RF3 | O dashboard deve apresentar indicadores de emprego por setor |
+| RF4 | O dashboard deve permitir a filtragem dos dados por ano |
+| RF5 | O dashboard deve apresentar uma análise específica do setor aeronáutico |
+| RF6 | O dashboard deve permitir a comparação do setor aeronáutico com outros setores |
+| RF7 | O dashboard deve apresentar a distribuição geográfica dos dados (UF ou município) |
+| RF8 | O dashboard deve apresentar gráficos interativos |
+| RF9 | O dashboard deve permitir navegação entre diferentes telas |
+
+### Requisitos Não Funcionais:
+
+| Número do Requisito | Requisito do Parceiro |
+|---------------------|-----------------------|
+| RNF1 | O dashboard deve apresentar boa performance na exibição dos dados |
+| RNF2 | O dashboard deve ser intuitivo e de fácil utilização |
+| RNF3 | Os dados apresentados devem ser confiáveis e consistentes |
+| RNF4 | O dashboard deve suportar grande volume de dados da RAIS |
+| RNF5 | O dashboard deve permitir atualização dos dados |
+| RNF6 | O dashboard deve possuir visualização clara e organizada |
+| RNF7 | O dashboard deve ser compatível com diferentes dispositivos |
+| RNF8 | O dashboard deve apresentar tempo de resposta adequado |
+
+## Backlog do Produto
+
+| Rank | Prioridade | ID | User Story | Estimativa (h) | Requisitos do Parceiro |
+|------|------------|----|------------|------------| -----------------------|
+| 1 | ALTA | US-1 | Como cliente, quero visualizar uma visão geral dos setores econômicos com base na RAIS para entender quais segmentos estão em destaque | 5 | RF01, RNF02, RNF06 |
+| 2 | ALTA | US-2 | Como cliente, quero comparar os setores econômicos para identificar quais possuem maior volume de vínculos empregatícios | 5 | RF02, RNF01 |
+| 3 | ALTA | US-3 | Como cliente, quero visualizar indicadores de emprego por setor para apoiar análises estratégicas | 5 | RF03, RNF03 |
+| 4 | ALTA | US-4 | Como cliente, quero filtrar os dados pelo ano de 2024 para analisar  | 7 | RF04, RNF05 |
+| 5 | ALTA | US-5 | Como cliente, gostaria de visualizar em uma segunda tela focada no setor aeronáutico para aprofundar a análise | 5 | RF05, RNF06 |
+| 6 | ALTA | US-6 | Como cliente, quero analisar o desempenho do setor aeronáutico em relação aos demais setores | 5 | RF06, RNF01 |
+| 7 | MÉDIA | US-7 | Como cliente, quero visualizar dados por região (UF e município) para entender a distribuição geográfica na região | 5 | RF07, RNF04 |
+| 8 | MÉDIA | US-8 | Como cliente, quero visualizar gráficos claros e interativos para facilitar a interpretação dos dados | 3 | RF08, RNF02 |
+| 9 | MÉDIA | US-9 | Como cliente, quero identificar tendências e padrões nos dados de emprego para apoiar decisões | 5 | RF03, RNF03 |
+| 10 | BAIXA | US-10 | Como cliente, quero navegar entre diferentes telas do dashboard para explorar os dados de forma intuitiva | 2 | RF09, RNF02 |
