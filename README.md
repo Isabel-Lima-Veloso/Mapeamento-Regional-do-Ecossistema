@@ -6,8 +6,7 @@ Este projeto tem como objetivo tratar dados e desenvolver um dashboard, visando 
 ♦ [Visualizar Dashboard](https://app.powerbi.com/view?r=eyJrIjoiNzVmOTdmOWMtOGE5Ny00ZmFiLWJhYzUtZGNiZjA4ZDEwOTNjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=af661d0682da87ab750f)
 
 
-♦ [Documentação]([Documentação do Mapeamento.pdf](https://github.com/user-attachments/files/35714994/Documentacao.do.Mapeamento.pdf))
-
+♦ [Documentação](https://github.com/user-attachments/files/35714994/Documentacao.do.Mapeamento.pdf)
 
 
 ♦ [Historia de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Demonstra%C3%A7%C3%A3o%20Dashboard.md)
@@ -24,6 +23,8 @@ Este projeto tem como objetivo tratar dados e desenvolver um dashboard, visando 
   <img src="https://github.com/user-attachments/assets/2d09ff6a-58b9-4582-9270-4984dc7b776a" width="48" />
   <img src="https://github.com/user-attachments/assets/ec7f6d82-7c84-4871-9c70-865951236cc5" width="48" />
 </p>
+
+### Minha experiência
 
 ## Equipe
 
