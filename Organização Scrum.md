@@ -1,3 +1,23 @@
+## Dores do usuário - Questionamentos que movem o projeto
+
+° Quais são os principais setores industriais e de serviços presentes na região de São José dos Campos? 
+
+
+° Como esses setores estão distribuídos geograficamente no município e na região, quais tipos de atividades produtivas predominam?
+
+
+° Quais são os principais macroprocessos produtivos identificados nas empresas da região?
+
+
+° Qual a relação entre os setores industriais presentes e o desenvolvimento tecnológico regional?
+
+
+° Como o ecossistema produtivo regional se conecta com inovação, tecnologia e desenvolvimento econômico?
+
+
+° Quais oportunidades de atuação profissional podem ser identificadas para o engenheiro de produção nesse contexto?
+
+
 ## Requisitos
 Os requisitos são as necessidades e condições que o sistema deve atender para cumprir seus objetivos. Eles definem o que será desenvolvido e podem ser divididos em requisitos funcionais (o que o sistema faz) e não funcionais (como o sistema deve funcionar).
 
@@ -40,13 +60,3 @@ O backlog é uma lista organizada de todas as funcionalidades, melhorias e taref
 | 6 | ALTA | US-6 | Como cliente, quero analisar o desempenho do setor aeronáutico em relação aos demais setores | 5 | 3 | RF06, RNF01|
 | 9 | MÉDIA | US-9 | Como cliente, quero identificar tendências e padrões nos dados de emprego para apoiar decisões | 5 | 3 | RF03, RNF03|
 | 10 | BAIXA | US-10 | Como cliente, quero navegar entre diferentes telas do dashboard para explorar os dados de forma intuitiva | 2 | 3 | RF09, RNF02 |
-
-
-## Dores do usuário - Questionamentos que movem o projeto
-
-° Quais são os principais setores industriais e de serviços presentes na região de São José dos Campos? 
-° Como esses setores estão distribuídos geograficamente no município e na região, quais tipos de atividades produtivas predominam?
-° Quais são os principais macroprocessos produtivos identificados nas empresas da região?
-° Qual a relação entre os setores industriais presentes e o desenvolvimento tecnológico regional?
-° Como o ecossistema produtivo regional se conecta com inovação, tecnologia e desenvolvimento econômico?
-° Quais oportunidades de atuação profissional podem ser identificadas para o engenheiro de produção nesse contexto?
