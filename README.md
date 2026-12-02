@@ -13,6 +13,9 @@ Este projeto consiste no desenvolvimento de um portal com dashboards interativos
 ♦ [Documentação](https://github.com/user-attachments/files/35714994/Documentacao.do.Mapeamento.pdf)
 
 
+♦ [Apresentação Visual](https://github.com/user-attachments/files/35720302/Slides.-.Mapeamento.Regional.do.Ecossistema.Industrial.pdf)
+
+
 ♦ [Resumo de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Dashboard.md)
 
 
