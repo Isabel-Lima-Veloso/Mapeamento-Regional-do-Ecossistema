@@ -7,6 +7,9 @@ Este projeto tem como objetivo tratar dados e desenvolver um dashboard, visando 
 
 ♦ [Historia de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Demonstra%C3%A7%C3%A3o%20Dashboard.md)
 
+
+♦ [Informações da organização do projeto](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Organiza%C3%A7%C3%A3o.md)
+
 ## Tecnologias Utilizadas
 <p>
   <a href="https://skillicons.dev">
