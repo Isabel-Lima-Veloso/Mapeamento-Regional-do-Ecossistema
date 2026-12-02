@@ -1,8 +1,8 @@
 ## Requisitos
+Os requisitos são as necessidades e condições que o sistema deve atender para cumprir seus objetivos. Eles definem o que será desenvolvido e podem ser divididos em requisitos funcionais (o que o sistema faz) e não funcionais (como o sistema deve funcionar).
 
-### Requisitos Funcionais:
 
-| Número do Requisito | Requisito do Parceiro |
+| Número do Requisito | Requisito Funcionais do Projeto |
 |---------------------|-----------------------|
 | RF1 | O dashboard deve apresentar uma visão geral dos setores econômicos de São José dos Campos e Região com base na RAIS |
 | RF2 | O dashboard deve permitir a comparação entre setores econômicos |
@@ -14,9 +14,7 @@
 | RF8 | O dashboard deve apresentar gráficos interativos |
 | RF9 | O dashboard deve permitir navegação entre diferentes telas |
 
-### Requisitos Não Funcionais:
-
-| Número do Requisito | Requisito do Parceiro |
+| Número do Requisito | Requisito Não Funcionais do Projeto |
 |---------------------|-----------------------|
 | RNF1 | O dashboard deve apresentar boa performance na exibição dos dados |
 | RNF2 | O dashboard deve ser intuitivo e de fácil utilização |
@@ -27,7 +25,9 @@
 | RNF7 | O dashboard deve ser compatível com diferentes dispositivos |
 | RNF8 | O dashboard deve apresentar tempo de resposta adequado |
 
-## Backlog do Produto
+## Backlog do Produto do Projeto
+O backlog é uma lista organizada de todas as funcionalidades, melhorias e tarefas que precisam ser desenvolvidas em um projeto. Ele funciona como um planejamento dinâmico, onde as atividades são priorizadas de acordo com sua importância e necessidade.
+
 
 | Rank | Prioridade | ID | User Story | Estimativa (h) | Requisitos do Parceiro |
 |------|------------|----|------------|------------| -----------------------|
