@@ -9,7 +9,7 @@ Este projeto tem como objetivo tratar dados e desenvolver um dashboard, visando 
 ♦ [Documentação](https://github.com/user-attachments/files/35714994/Documentacao.do.Mapeamento.pdf)
 
 
-♦ [Historia de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Demonstra%C3%A7%C3%A3o%20Dashboard.md)
+♦ [Resumo de desenvolvimento](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Demonstra%C3%A7%C3%A3o%20Dashboard.md)
 
 
 ♦ [Informações da organização do projeto](https://github.com/Isabel-Lima-Veloso/Mapeamento-Regional-do-Ecossistema/blob/main/Organiza%C3%A7%C3%A3o.md)
