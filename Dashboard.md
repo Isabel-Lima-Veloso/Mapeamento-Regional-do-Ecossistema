@@ -23,8 +23,8 @@ Construção da base inicial e criação dos primeiros elementos de interface.
 - **Limitações:** filtros limitados.  
 - **Escopo reduzido:** foco apenas na criação da fundação do dashboard, sem foco direto na área da aeronautica.
   
-## [Visualização do Dashboard Publicado](https://youtu.be/Vb84qCSkiZw)
-<img width="1162" height="650" alt="DashBoardSprint1" src="https://github.com/user-attachments/assets/a5327640-077f-48d0-9c2a-d3cd9e3fd627" /><img width="426" height="240" alt="Untitled ‑ Made with FlexClip" src="https://github.com/user-attachments/assets/7efae772-c6ab-4642-a1c3-9deecdc8af29" />
+ ## [Visualização do Dashboard Publicado](https://youtu.be/Vb84qCSkiZw)
+<img width="1162" height="650" alt="DashBoardSprint1" src="https://github.com/user-attachments/assets/a5327640-077f-48d0-9c2a-d3cd9e3fd627" />
 
 ---
 
@@ -83,6 +83,8 @@ Termino do dashboard e dores do cliente
 - **Limitações:** Sem suporte para celular
   
 ## [Navegação no Dashboard Publicado](https://app.powerbi.com/view?r=eyJrIjoiNzVmOTdmOWMtOGE5Ny00ZmFiLWJhYzUtZGNiZjA4ZDEwOTNjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9&pageName=af661d0682da87ab750f)
+## [Visualização do Dashboard Publicado]
+<img width="1162" height="650" alt="Untitled ‑ Made with FlexClip" src="https://github.com/user-attachments/assets/7efae772-c6ab-4642-a1c3-9deecdc8af29" />
 
 </body>
 </html>
